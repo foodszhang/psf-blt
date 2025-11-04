@@ -15,7 +15,6 @@ $$ I_{\text{obs}} \approx H_\phi \otimes F_{\text{int}} + \epsilon $$
 其中，$H_\phi$ 为空间可变散射核，$F_{\text{int}}$ 为去散射光源，$\otimes$ 为空间可变卷积，$\epsilon$ 为噪声。  
 
 ## 2. 网络整体架构  
-
 网络由 **3大模块** 组成，训练分 **2个阶段**，整体流程如图1所示：  
 
 ```  
